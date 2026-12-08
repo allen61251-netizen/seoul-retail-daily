@@ -6,14 +6,14 @@
 id: seoul-retail-daily                 # 영문 소문자·숫자·하이픈. 저장소 이름과 같게 (예: finance-daily)
 name: 서울소비자금융 Daily Newsletter                 # 뉴스레터 이름 (사이트 제목, 텔레그램 첫 줄 [이름])
 cover_word: SEOUL               # 사이트 바닥 큰 글자 (2~4자)
-description: 개인 대출 시장과 가계대출 규제·연체 동향, 주요 지표를 평일 오전 8시 30분에 정리합니다.
+description: 개인 대출 시장과 가계대출·부동산 정책, 업권별 가계대출 동향, 주요 지표를 평일 오전 8시 30분에 정리합니다.
 frequency_label: 평일 오전 8시 30분
 team: 하나캐피탈 서울소비자금융
 news_title: 개인금융 동향           # 사이트 '이번 호 ○○' 제목
 
 site_url: "https://allen61251-netizen.github.io/seoul-retail-daily"                   # 예: https://아이디.github.io/finance-daily
 github_repo: "allen61251-netizen/seoul-retail-daily"                # 예: 아이디/finance-daily
-telegram: ""                   # 텔레그램 공개 채널 주소(예 finance_daily, @ 없이). 텔레그램 연결 단계에서 채움
+telegram: hc_seoul_retail_daily                   # 텔레그램 공개 채널 주소(예 finance_daily, @ 없이). 텔레그램 연결 단계에서 채움
 short_url: ""                  # 무료 단축 링크(팀원 안내·QR용)
 data_tab: false                # 추적 탭(확장 시연) 사용 여부
 
