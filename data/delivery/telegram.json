@@ -12,6 +12,12 @@
    "hash": "cccc09064df8c61e",
    "sent_at": "2026-12-09T08:30:01+09:00",
    "edited_at": null
+  },
+  "2026-12-10": {
+   "message_id": 4,
+   "hash": "3c51b17797b02e31",
+   "sent_at": "2026-12-10T08:30:01+09:00",
+   "edited_at": null
   }
  },
  "check": {
@@ -19,12 +25,12 @@
   "bot": "@hc_seoul_retail_daily_bot",
   "chat": "@hc_seoul_retail_daily",
   "title": "서울소비자금융 Daily Newsletter",
-  "subscribers": 6,
+  "subscribers": 7,
   "error": null,
-  "at": "2026-12-09T07:47:52+09:00"
+  "at": "2026-12-10T07:48:33+09:00"
  },
  "last": {
-  "at": "2026-12-09T08:30:01+09:00",
-  "result": "2026-12-09 게시"
+  "at": "2026-12-10T08:30:01+09:00",
+  "result": "2026-12-10 게시"
  }
 }
